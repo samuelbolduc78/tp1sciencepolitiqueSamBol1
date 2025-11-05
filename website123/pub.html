@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <div class="profile-card">
+      <img src="profile.jpg" alt="Profile picture" class="avatar" />
+      <h2 class="name">Samuel Bolduc</h2>
+      <p class="role">Web Developer • Montréal</p>
+      <p class="bio">
+        Building clean, modern web apps with simple UI and smooth shadows.
+      </p>
+    </div>
+    <style>
+      body {
+        background-color: #111;
+        font-family: "Poppins", sans-serif;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        height: 100vh;
+      }
+      .profile-card {
+        background: #1c1c1c;
+        color: #f0f0f0;
+        width: 280px;
+        padding: 1.5rem;
+        border-radius: 1rem;
+        text-align: center;
+        box-shadow: 0 -4px 8px rgba(255, 255, 255, 0.05),
+          0 8px 16px rgba(0, 0, 0, 0.4);
+        transition: transform 0.2s ease, box-shadow 0.2s ease;
+      }
+      .profile-card:hover {
+        transform: translateY(-4px);
+        box-shadow: 0 -6px 12px rgba(255, 255, 255, 0.05),
+          0 10px 20px rgba(0, 0, 0, 0.5);
+      }
+      .avatar {
+        width: 90px;
+        height: 90px;
+        border-radius: 50%;
+        margin-bottom: 1rem;
+        border: 2px solid #444;
+        box-shadow: 0 0 6px rgba(255, 255, 255, 0.05);
+      }
+      .name {
+        margin: 0;
+        font-size: 1.4rem;
+        color: white;
+      }
+      .role {
+        color: #aaa;
+        font-size: 0.9rem;
+        margin-top: 0.2rem;
+      }
+      .bio {
+        color: #ccc;
+        font-size: 0.85rem;
+        margin-top: 0.8rem;
+        line-height: 1.4;
+      }
+    </style>
+  </body>
+</html>
